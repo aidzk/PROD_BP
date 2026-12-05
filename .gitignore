@@ -1,1 +1,9 @@
 .DS_Store
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Generated model outputs and experiment runs
+/outputs/
+/wandb/run-*/
