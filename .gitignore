@@ -1,9 +1,41 @@
-.DS_Store
-
-# Python bytecode
+# Python environments, bytecode, and test/tool caches
+.venv/
+.venv-*/
+venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 
-# Generated model outputs and experiment runs
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+runpod
+runpod.pub
+
+# Dataset preprocessing caches (keep the canonical dataset files)
+/data/**/cache-*.arrow
+
+# Experiment outputs, downloaded model weights, and tracking logs
 /outputs/
-/wandb/run-*/
+/wandb/
+/mlruns/
+/runs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
